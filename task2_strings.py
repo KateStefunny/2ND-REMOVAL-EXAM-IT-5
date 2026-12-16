@@ -31,6 +31,11 @@ first_name = input()
 last_name = input()
 plate = input()
 area = input()
-slot = input()
+ticket = input()
 
 # TODO - Write your code below.
+print("Driver:", first_name,)
+print("Plate:", plate)
+print("Location:", area)
+print("Ticket:", ticket)
+
