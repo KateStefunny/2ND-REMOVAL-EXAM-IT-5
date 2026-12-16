@@ -34,3 +34,17 @@ area = input()
 slot = input()
 
 # TODO - Write your code below.
+customer_first = first_name.strips().title()
+customer_last = last_name.strips().title()
+customer_plate = plate.strips().title().uppercase()
+customer_area = area.strips()
+customer_slot = slot.strips().uppercase()
+
+
+initial = f"{customer_first}{customer_last}"
+ticket = f""
+
+print(f"Driver: {customer_first} {customer_last}" )
+print(f"Plate: {customer_plate}{initial}")
+print(f"Location: {customer_area} / {customer_slot}")
+print(f"Ticket: {ticket}")

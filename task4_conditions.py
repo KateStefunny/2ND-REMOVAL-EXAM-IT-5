@@ -35,3 +35,25 @@ parking_fee = float(input())
 payment = float(input())
 
 # TODO - Write your code below.
+permit = ""
+student = ""
+faculty = ""
+payment = ""
+
+if permit == student:
+    status = parking_fee - 20
+elif permit == faculty:
+    status = parking_fee - 30
+else :
+    status = parking_fee
+
+print("Position: " , student, faculty)    
+print("Discount: " , parking_fee)
+print("Amount dou: " , payment)
+
+if payment > 100:
+    pays = "OK"
+else:
+    pays = "Insufficient payment"
+print("Payment: ", pays)
+
