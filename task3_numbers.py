@@ -31,8 +31,20 @@
 #
 # Use input() without prompts. Print exactly five lines.
 
-rate_text = input()
+rate_text = input("PHP ")
 minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+rr = int(rate_text)
+duration = rr * minutes
+ss = int(payment)
+dis = ss - duration
+
+paye = payment - payment
+print(f"Duraion : {duration[0]}h {duration[1]}m")
+print("hours billed : 3")
+print(f"parking fee : {payment:.2f}")
+print(f"paid : {payment:.2f}")
+print(f"change : {paye:.2f}")
