@@ -47,3 +47,43 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+clean_first = first_name.strip().title()
+clean_last = last_name.strip().title()
+clean_plate = plate.strip().replace(" ", "").replace("-", "").upper()
+
+hourly_rate = float(rate_text.replace("PHP", "").strip())
+hours = minutes // 60
+leftover_minutes = minutes % 60
+billed_hours = (minutes + 59) // 60
+parking_fee = round(hourly_rate * billed_hours, 2)
+
+clean_permit = permit.strip().lower()
+if clean_permit == "student":
+    discount_rate = 0.20
+elif clean_permit == "faculty" or clean_permit == "staff":
+    discount_rate = 0.30
+else:
+    discount_rate = 0.0
+
+discount = parking_fee * discount_rate
+if discount > 40:
+    discount = 40.0
+discount = round(discount, 2)
+
+amount_due = round(parking_fee - discount, 2)
+
+print(f"Driver: {clean_first} {clean_last}")
+print(f"Plate: {clean_plate}")
+print(f"Duration: {hours}h {leftover_minutes}m")
+print(f"Hours billed: {billed_hours}")
+print(f"Parking fee: {parking_fee:.2f}")
+print(f"Discount: {discount:.2f}")
+print(f"Amount due: {amount_due:.2f}")
+print(f"Paid: {payment:.2f}")
+
+if payment >= amount_due:
+    change = round(payment - amount_due, 2)
+    print(f"Change: {change:.2f}")
+else:
+    balance_due = round(amount_due - payment, 2)
+    print(f"Balance due: {balance_due:.2f}")
