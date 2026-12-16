@@ -47,3 +47,10 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+customer_first = first_name.strips().title()
+customer_last = last_name.strips().title()
+customer_plate = plate.strips().title().uppercase()
+
+
+print(f"Driver: {customer_first}{customer_last}")
+print(f"Plate: {customer_plate}")
