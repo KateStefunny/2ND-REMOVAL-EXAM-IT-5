@@ -34,3 +34,70 @@ area = input()
 slot = input()
 
 # TODO - Write your code below.
+
+
+
+first_name = input()
+last_name = input()
+plate = input()
+area = input()
+slot = input()
+
+
+
+def name(first_name, last_name):
+
+    if name(first_name):
+        name = first_name.upper()
+
+    elif name(last_name):
+        name = last_name.upper()
+
+    else:
+        print("Name not in the list")
+
+def plate(plates):
+    
+    if plate not in plates:
+        plate = plates.strip()
+    
+    else:
+        print("Plate not in the list")
+
+def area(areas):
+    
+    if area not in areas:
+        area = areas.replace()
+
+    elif area in areas:
+        are = areas.strip()
+
+    else:
+        print("Area not seen")
+
+def slot(slots):
+
+    if slot not in slots:
+        slot = slots.title()
+
+    elif slot in slots:
+        slot = slots.upper()
+
+    else:
+        print("Slot empty")
+
+def format_name(raw):
+    parts = raw.split(",")
+
+    last = parts[0].strip().title()
+    first = parts[1].strip().title()
+
+    return last + ", " + first
+
+
+def driver_name(last, first, plate, slot):
+    plate = str(plate)[-2:]
+    initials = last[0].upper() + first[0].upper()
+    slot = str(slot).zfill(4)
+
+    return plate + "-" + initials + "-" + slot
