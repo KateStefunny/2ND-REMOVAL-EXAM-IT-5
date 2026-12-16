@@ -47,3 +47,29 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+clean_f = first_name.strip().title()
+clean_l = last_name.strip().title()
+clean_plate = plate.strip().replace(" ", "").replace("-", "").upper()
+
+normalized_type = permit.strip().lower()
+
+if normalized_type == "student":
+    rate = 0.20
+elif normalized_type in ("faculty", "staff"):
+    rate = 0.30
+else:
+    rate = 0.0
+
+discount = round(parking_fee * rate , 2)
+amount_due = round(parking_fee - discount, 2)
+
+
+print(f"Driver: {clean_f} {clean_l}")
+print(f"Plate: {clean_plate}")
+print(f"Discount: {discount:.2f}")
+print(f"Amount due: {amount_due:.2f}")
+
+if payment >= amount_due:
+    print("Payment OK")
+else:
+    print("Insufficient Payment")
