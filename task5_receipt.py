@@ -47,3 +47,50 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+first_name = input()
+last_name = input()
+plate = input()
+rate_text = input()
+minutes = int(input())
+permit = input()
+payment = float(input())
+
+# 1. Format driver's name and plate
+clean_first = first_name.strip().capitalize()
+clean_last = last_name.strip().capitalize()
+driver_name = f"{clean_first} {clean_last}"
+clean_plate = plate.strip().replace("-", "").replace(" ", "").upper()
+
+# 2. Parse rate, calculate duration, billed hours, and parking fee
+rate = float(rate_text.replace("PHP", "").strip())
+hours = minutes // 60
+mins = minutes % 60
+hours_billed = (minutes + 59) // 60
+parking_fee = round(hours_billed * rate, 2)
+
+# 3. Apply permit discount (20% for student, capped at 40.00)
+permit_clean = permit.strip().lower()
+if permit_clean == "student":
+    discount = round(min(parking_fee * 0.20, 40.00), 2)
+else:
+    discount = 0.00
+
+amount_due = round(parking_fee - discount, 2)
+
+# 4. Print the first 8 lines of the receipt
+print(f"Driver: {driver_name}")
+print(f"Plate: {clean_plate}")
+print(f"Duration: {hours}h {mins}m")
+print(f"Hours billed: {hours_billed}")
+print(f"Parking fee: {parking_fee:.2f}")
+print(f"Discount: {discount:.2f}")
+print(f"Amount due: {amount_due:.2f}")
+print(f"Paid: {payment:.2f}")
+
+# 5. Print change or remaining balance due
+if payment >= amount_due:
+    change = round(payment - amount_due, 2)
+    print(f"Change: {change:.2f}")
+else:
+    balance_due = round(amount_due - payment, 2)
+    print(f"Balance due: {balance_due:.2f}")
