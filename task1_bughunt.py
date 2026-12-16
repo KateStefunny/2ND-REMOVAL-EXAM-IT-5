@@ -20,3 +20,16 @@ elif minutes > 30:
     print("Standard")
 else:
     print("Extended")
+
+
+
+## changes
+
+minutes = int(input)
+
+if minutes <= 30:
+    print("Quick")
+elif minutes > 30:
+    print("Standard")
+else:
+    print("Extended")

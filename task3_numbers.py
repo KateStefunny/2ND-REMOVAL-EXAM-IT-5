@@ -36,3 +36,39 @@ minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+
+rate_text = input()
+minutes = int(input())
+payment = float(input())
+
+
+
+
+
+def rate_text(rate):
+
+    if rates(rate):
+        rates = rate.upper()
+
+    elif rates(rate):
+        rates = rate_text.upper()
+
+    else:
+        print(" ")
+
+def minutes(time):
+    
+    if minutes(time) >= 60:
+        print("1 Hour")
+    
+    else:
+        print(" ")
+
+def payment(pays):
+    
+    if payment(pays) == 20:
+        print("Paid")
+
+    else:
+        print("Extend")
