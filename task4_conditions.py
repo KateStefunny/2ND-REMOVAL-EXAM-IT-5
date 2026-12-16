@@ -35,3 +35,23 @@ parking_fee = float(input())
 payment = float(input())
 
 # TODO - Write your code below.
+if permit == (student):
+    discount = 0.20
+elif permit == (faculty or staff):
+    discount = 0.30
+else:
+    discount = 0
+
+limit = round(40, discount,2)
+Discount = round(parking_fee - discount, 2)
+parking_fee = round(discount - parking_fee, 2)
+
+print(f"Discount: {Discount}")
+print(f"Amount due: {parking_fee}")
+
+if permit <= 40:
+    print("Payment successful")
+else:
+    print("Insufficient payment")
+
+
