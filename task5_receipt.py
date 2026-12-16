@@ -47,3 +47,36 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+
+minutes = int(input())
+
+if minutes <= 30:
+    print("Quick")
+elif minutes > 30:
+    print("Standard")
+else:
+    print("Extended")
+
+print(f"\nDriver: {first_name.strip().title()} {last_name.strip().title()}")
+print(f"Plate: {plate.strip().upper().replace("-","")}")
+
+print(f"Ticket: {first_name.strip()[0].upper()}{last_name.strip()[0].upper()}-{plate.strip()[-3:]}")
+
+discount = 0
+
+
+
+amount = payment - discount
+
+print(f"discount : {discount:.2f}")
+print(f"amount due : {amount:.2f}")
+
+if payment >= amount :
+    print("payment ok")
+
+else :
+    print("innuficient pay")
+
+
+
+

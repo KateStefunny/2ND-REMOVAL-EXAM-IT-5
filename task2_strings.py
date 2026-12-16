@@ -34,3 +34,7 @@ area = input()
 slot = input()
 
 # TODO - Write your code below.
+print(f"\nDriver: {first_name.strip().title()} {last_name.strip().title()}")
+print(f"Plate: {plate.strip().upper().replace("-","")}")
+print(f"Location: {area.strip().upper()} / {slot.strip().upper()}")
+print(f"Ticket: {first_name.strip()[0].upper()}{last_name.strip()[0].upper()}-{plate.strip()[-3:]}")
