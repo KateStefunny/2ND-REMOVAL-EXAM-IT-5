@@ -40,22 +40,19 @@ plate = input()
 area = input()
 slot = input()
 
-# TODO - Write your code below.
-# 1. Clean and format names, area, and slot
 clean_first = first_name.strip().title()
 clean_last = last_name.strip().title()
 clean_area = area.strip().title()
 clean_slot = slot.strip().upper()
 
-# 2. Clean and format license plate
+
 clean_plate = plate.strip().replace(" ", "").replace("-", "").upper()
 
-# 3. Build the ticket code
+
 initials = clean_first[0] + clean_last[0]
 last_three_digits = clean_plate[-3:]
 ticket_code = f"{initials}-{last_three_digits}"
 
-# Output the exact four lines
 print(f"Driver: {clean_first} {clean_last}")
 print(f"Plate: {clean_plate}")
 print(f"Location: {clean_area} / {clean_slot}")
