@@ -36,3 +36,24 @@ minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+
+print ("Duration: "+ minutes)
+print ()
+
+
+rate = float(rate_text.replace("PHP", "").strip())
+
+hours = minutes // 60
+leftover_minutes = minutes % 60
+
+hours_billed = (minutes + 59) // 60
+
+fee = round(rate * hours_billed, 2)
+change = round(payment - fee, 2)
+
+print(f"Duration: {hours}h {leftover_minutes}m")
+print(f"Hours billed: {hours_billed}")
+print(f"Parking fee: {fee:.2f}")
+print(f"Paid: {payment:.2f}")
+print(f"Change: {change:.2f}")

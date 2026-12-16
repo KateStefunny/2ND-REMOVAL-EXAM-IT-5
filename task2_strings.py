@@ -34,3 +34,23 @@ area = input()
 slot = input()
 
 # TODO - Write your code below.
+
+first_name = first_name.strip().title()
+last_name = last_name.strip().title()
+plate = plate.strip().title()
+area = area.strip().title()
+slot = slot.strip().upper()
+
+
+initials = first_name.strip().upper [0] + "." + last_name.strip().upper [0] + "."
+plate = plate.upper(len())
+
+
+
+print (first_name) + (last_name) + "Driver:"
+print (plate) 
+print (area) + "Location:"
+print (slot)    
+
+
+

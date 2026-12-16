@@ -47,3 +47,25 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+
+first_name = first_name.strip().title()
+last_name = last_name.strip().title()
+
+rate = float(rate_text.replace("PHP", "").strip())
+
+hours = minutes // 60
+leftover_minutes = minutes % 60
+
+hours_billed = (minutes + 59) // 60
+fee = round(rate * hours_billed, 2)
+change = round(payment - fee, 2)
+
+if payment >= 40:
+    print ("ok")
+elif payment <= 40:
+    print ("not ok")
+
+
+
+print(f"Duration: {hours}h {leftover_minutes}m")
+print(f"Hours billed: {hours_billed}")

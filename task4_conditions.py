@@ -35,3 +35,11 @@ parking_fee = float(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+
+if payment >= 40:
+    print ("ok")
+elif payment <= 40:
+    print ("not ok")
+else:
+    print ("thankyou")
