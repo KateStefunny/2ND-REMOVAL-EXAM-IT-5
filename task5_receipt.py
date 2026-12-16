@@ -46,4 +46,62 @@ minutes = int(input())
 permit = input()
 payment = float(input())
 
-# TODO - Write your code below.
+first_name = input().strip().title()
+last_name = input().strip().title()
+plate = input().strip().replace(" ", "").replace("-", "").upper()
+area = input().strip().title()
+slot = input().strip().upper()
+
+ticket = first_name[0] + last_name[0] + "-" + plate[-3:]
+
+print("Driver:", first_name, last_name)
+print("Plate:", plate)
+print("Location:", area, "/", slot)
+print("Ticket:", ticket)
+
+
+rate_text = input()
+minutes = int(input())
+payment = float(input())
+
+rate = float(rate_text.replace("PHP", "").strip())
+
+hours = minutes // 60
+leftover_minutes = minutes % 60
+
+billed_hours = (minutes + 59) // 60
+
+fee = round(rate * billed_hours, 2)
+change = round(payment - fee, 2)
+
+print(f"Duration: {hours}h {leftover_minutes}m")
+print(f"Hours billed: {billed_hours}")
+print(f"Parking fee: {fee:.2f}")
+print(f"Paid: {payment:.2f}")
+print(f"Change: {change:.2f}")
+
+permit = input().strip().lower()
+parking_fee = float(input())
+payment = float(input())
+
+if permit == "student":
+    rate = 0.20
+elif permit == "faculty" or permit == "staff":
+    rate = 0.30
+else:
+    rate = 0.0
+
+discount = parking_fee * rate
+if discount > 40:
+    discount = 40.0
+
+discount = round(discount, 2)
+amount_due = round(parking_fee - discount, 2)
+
+print(f"Discount: {discount:.2f}")
+print(f"Amount due: {amount_due:.2f}")
+
+if payment >= amount_due:
+    print("Payment OK")
+else:
+    print("Insufficient payment")
