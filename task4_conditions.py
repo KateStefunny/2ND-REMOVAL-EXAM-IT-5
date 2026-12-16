@@ -35,3 +35,15 @@ parking_fee = float(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+discount = int(input())
+discount = -1.0
+    if student 
+        discount == 2.0
+    elif [faculty, staff] 
+        discount == 3.0
+    else 
+        discount == 0 
+permit = input()
+parking_fee = float(input())
+payment = float(input())
