@@ -34,4 +34,23 @@ permit = input()
 parking_fee = float(input())
 payment = float(input())
 
-# TODO - Write your code below.
+# TODO - Write your code below
+print("Discount:", parking_fee)
+print("Amount due:", payment)
+
+
+student_discount = ("20%")
+faculty_discount = ("30%")
+
+discount = payment - student_discount
+
+drivers = int(input())
+if drivers >= parking_fee:
+    parking_fee - student_discount()
+elif drivers >= parking_fee:
+    parking_fee - faculty_discount()
+elif drivers >= parking_fee:
+    print("Payment OK")
+else:
+    print("Insuffiecient payment")
+
