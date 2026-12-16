@@ -36,3 +36,6 @@ minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+rate = rate_text.strip().replace("PHP", "")
+
+
