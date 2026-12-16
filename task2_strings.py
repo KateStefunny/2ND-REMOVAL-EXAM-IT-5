@@ -33,4 +33,15 @@ plate = input()
 area = input()
 slot = input()
 
-# TODO - Write your code below.
+first_name = input().strip().title()
+last_name = input().strip().title()
+plate = input().strip().replace(" ", "").replace("-", "").upper()
+area = input().strip().title()
+slot = input().strip().upper()
+
+ticket = first_name[0] + last_name[0] + "-" + plate[-3:]
+
+print("Driver:", first_name, last_name)
+print("Plate:", plate)
+print("Location:", area, "/", slot)
+print("Ticket:", ticket)
