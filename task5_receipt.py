@@ -47,3 +47,17 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+
+rate = float(rate_text.replace("PHP", "").strip())
+hours = minutes // 60
+remaining_minutes = minutes % 60
+billed_hours = (minutes + 59) // 60
+parking_fee = round(rate * billed_hours , 2)
+
+if permit == "student":
+    discount = parking_fee * 0.20
+else:
+    discount = 0
+
+print int(input(" ",))
+print("Plate: ")       
