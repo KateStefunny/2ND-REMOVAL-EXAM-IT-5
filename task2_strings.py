@@ -30,7 +30,24 @@
 first_name = input()
 last_name = input()
 plate = input()
-area = input()
-slot = input()
+location = input()
+ticket = input()
 
 # TODO - Write your code below.
+
+driver = input()
+
+clean_first = first_name.strip().title()
+clean_last = last_name.strip().title()
+clean_plate = plate.strip().title()
+clean_location = location.strip()
+clean_ticket = ticket.strip()
+
+clean_id = driver.strip()
+
+masked_id = "*" * (len(clean_id) - 3) + clean_id[-3:]
+
+print(f"Driver: {clean_first} {clean_last}")
+print(f"Plate: {clean_plate}")
+print(f"Location: {masked_id}")
+print(f"Ticket: {masked_id}")
