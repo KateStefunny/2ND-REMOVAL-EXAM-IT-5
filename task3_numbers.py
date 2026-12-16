@@ -36,3 +36,13 @@ minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+duration = minutes % rate_text
+billed = 3
+parking = rate_text * billed
+
+print ("Duration:")
+print("Hours Billed:")
+print("Parking fee:")
+print("Paid:", payment)
+print("Change:")
