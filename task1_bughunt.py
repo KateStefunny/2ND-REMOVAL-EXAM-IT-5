@@ -20,3 +20,7 @@ elif minutes > 30:
     print("Standard")
 else:
     print("Extended")
+The error in this code is the minutes <=30 it should 1<=30 to print "quick" after if 
+#The error in this code is the if minutes <=30 it should be 1<=30 to print"quick". after that the elif minutes should be 31<=180 it print "Standard" and else it will print "Extend".
+#After that the elif minutes should be 31<=180 it print "Standard" and else it will print "Extend".
+  # be 31<=180 it print "Standard" and else it will print "Extend".
