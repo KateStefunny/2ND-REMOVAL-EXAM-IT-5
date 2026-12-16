@@ -33,6 +33,13 @@ plate = input()
 area = input()
 slot = input()
 
+
+
+
+
+
+
+
 # TODO - Write your code below.
 first_name = input()
 last_name = input()
