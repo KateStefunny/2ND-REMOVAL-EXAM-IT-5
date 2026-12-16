@@ -36,3 +36,11 @@ minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+
+
+print(f"Duration: ")
+print(f"Hours: ")
+print(f"Parking fee: ")
+print(f"Paid: ")
+print(f"Change: ")
