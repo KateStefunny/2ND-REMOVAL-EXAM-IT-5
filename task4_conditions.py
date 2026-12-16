@@ -36,14 +36,28 @@ payment = float(input())
 
 # TODO - Write your code below.
 
-discount = int(input())
-discount = -1.0
-    if student 
-        discount == 2.0
-    elif [faculty, staff] 
-        discount == 3.0
-    else 
-        discount == 0 
-permit = input()
-parking_fee = float(input())
-payment = float(input())
+
+clean_type = permit.strip().lower()
+
+if clean_type == "student":
+    discount = parking_fee * 0.20
+elif clean_type == "faculty" or clean_type == "staff":
+        discount = parking_fee * 0.30
+else:
+    discount = 0.0
+
+if parking_fee >= 500:
+    discount += 25.0
+
+discount = round(discount, 2)
+payable = round(parking_fee - discount, 2)
+
+print(f"Discount: {discount:.2f}")
+print(f"Payable: {payable:.2f}")
+
+if payment >= payable:
+    print("Payment OK")
+else:
+    print("Insufficient payment")
+
+        
