@@ -14,9 +14,9 @@
 
 minutes = int(input())
 
-if minutes <= 30:
-    print("Quick")
-elif minutes > 30:
+if minutes <30:
     print("Standard")
+elif minutes >= 30:
+    print("Quike")
 else:
     print("Extended")

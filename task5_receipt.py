@@ -47,3 +47,21 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+first_name = first_name.strip().title()
+last_name = last_name.strip().title()
+plate = plate.strip().title()
+
+if permit == (student):
+    discount = 0.20
+elif permit == (faculty or staff):
+    discount = 0.30
+else:
+    discount = 0
+
+Discount = round(parking_fee - discount, 2)
+parking_fee = round(discount - parking_fee, 2)
+
+print(f"Discount: {Discount}")
+print(f"Amount due: {parking_fee}")
+print(f"Driver: {first_name} {last_name}")
+print(f"Plate: {plate}")
