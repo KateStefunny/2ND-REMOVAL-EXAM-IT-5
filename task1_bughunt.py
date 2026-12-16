@@ -16,7 +16,10 @@ minutes = int(input())
 
 if minutes <= 30:
     print("Quick")
-elif minutes > 30:
-    print("Standard")
+elif minutes <= 180:
+    print("Standard")    
 else:
     print("Extended")
+ # the cause of the error is in elif statement its indacate there that (" elif minutes > 30:") but the 
+ #corect code of that line is (" elif minutes <= 180:")
+
