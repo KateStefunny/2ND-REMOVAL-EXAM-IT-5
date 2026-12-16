@@ -44,7 +44,7 @@ if permit.lower() == "student" :
 
 elif permit.lower() == "faculty" or permit.lower() == "staff" :
     discount = parking_fee * 0.30
-
+    
 amount = payment - discount
 
 print(f"discount : {discount:.2f}")
