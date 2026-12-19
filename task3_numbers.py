@@ -36,3 +36,28 @@ minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+rate_text = input()
+minutes = int(input())
+payment = float(input())
+
+# 1. Remove PHP and convert the hourly rate to a number
+rate = float(rate_text.replace("PHP", "").strip())
+
+# 2. Express actual duration as whole hours and leftover minutes
+hours = minutes // 60
+leftover_minutes = minutes % 60
+
+# 3. Round the time UP to a whole number of hours for billing
+hours_billed = (minutes + 59) // 60
+
+# 4 & 5. Calculate fee and change, rounded to two decimals
+parking_fee = round(rate * hours_billed, 2)
+change = round(payment - parking_fee, 2)
+
+# Output the five lines formatted as requested
+print(f"Duration: {hours}h {leftover_minutes}m")
+print(f"Hours billed: {hours_billed}")
+print(f"Parking fee: {parking_fee:.2f}")
+print(f"Paid: {payment:.2f}")
+print(f"Change: {change:.2f}")
+
